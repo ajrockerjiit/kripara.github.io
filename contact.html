@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Contact — KriPaRa</title>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<style>
+.contact-sec{background:var(--dark);padding:90px 5%}
+.contact-layout{display:grid;grid-template-columns:1fr 1.4fr;gap:60px;align-items:start;margin-top:56px}
+.contact-info h3{margin-bottom:12px}
+.contact-info p{color:var(--muted);font-size:15px;line-height:1.75;font-weight:300;margin-bottom:36px}
+.contact-details{display:flex;flex-direction:column;gap:16px;margin-bottom:40px}
+.cd-item{display:flex;align-items:flex-start;gap:14px}
+.cd-icon{width:42px;height:42px;border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:18px;flex-shrink:0;background:rgba(0,212,255,0.08);border:1px solid var(--border)}
+.cd-text label{font-size:11px;color:var(--muted);letter-spacing:0.08em;text-transform:uppercase;display:block;margin-bottom:3px}
+.cd-text a,.cd-text span{font-size:14px;color:var(--text);text-decoration:none;font-weight:400;transition:color .2s}
+.cd-text a:hover{color:var(--accent)}
+.office-hours{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:22px}
+.office-hours h5{font-family:'Syne',sans-serif;font-size:13px;color:#fff;margin-bottom:14px;letter-spacing:0.04em}
+.oh-row{display:flex;justify-content:space-between;margin-bottom:8px;font-size:13px}
+.oh-day{color:var(--muted);font-weight:300}
+.oh-time{color:var(--text);font-weight:500}
+.oh-row.active .oh-day{color:var(--green)}
+.oh-row.active .oh-time{color:var(--green)}
+
+/* FORM */
+.contact-form{background:var(--card);border:1px solid var(--border);border-radius:18px;padding:40px}
+.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-bottom:18px}
+.form-group{display:flex;flex-direction:column;gap:8px}
+.form-group.full{grid-column:1/-1}
+.form-group label{font-size:12px;color:var(--muted);letter-spacing:0.07em;text-transform:uppercase;font-weight:500}
+.form-group input,.form-group select,.form-group textarea{background:var(--mid);border:1px solid var(--border);border-radius:9px;padding:13px 16px;color:var(--text);font-family:'DM Sans',sans-serif;font-size:14px;font-weight:300;outline:none;transition:border .2s;width:100%}
+.form-group input:focus,.form-group select:focus,.form-group textarea:focus{border-color:var(--accent)}
+.form-group input::placeholder,.form-group textarea::placeholder{color:var(--muted)}
+.form-group select option{background:var(--mid)}
+.form-group textarea{resize:vertical;min-height:120px}
+.form-submit{width:100%;padding:16px;background:var(--accent);color:#000;border:none;border-radius:10px;font-family:'DM Sans',sans-serif;font-weight:700;font-size:15px;cursor:pointer;letter-spacing:0.02em;transition:all .2s;margin-top:4px}
+.form-submit:hover{background:#33DDFF;transform:translateY(-1px)}
+.form-note{font-size:12px;color:var(--muted);text-align:center;margin-top:14px;font-weight:300}
+
+/* OFFICES */
+.offices{background:var(--navy);padding:90px 5%}
+.offices-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px;margin-top:48px}
+.office-card{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:28px;transition:all .3s}
+.office-card:hover{border-color:rgba(0,212,255,0.3);transform:translateY(-3px)}
+.office-flag{font-size:28px;margin-bottom:12px}
+.office-card h4{margin-bottom:8px}
+.office-card p{font-size:13px;color:var(--muted);line-height:1.65;font-weight:300}
+.office-type{display:inline-block;margin-top:12px;font-size:10px;padding:3px 10px;border-radius:4px;font-weight:600;letter-spacing:0.08em}
+.ot-hq{background:rgba(0,212,255,0.1);color:var(--accent);border:1px solid var(--border)}
+.ot-branch{background:rgba(0,229,160,0.08);color:var(--green);border:1px solid rgba(0,229,160,0.2)}
+
+/* SUCCESS STATE */
+.success-msg{display:none;background:rgba(0,229,160,0.1);border:1px solid rgba(0,229,160,0.3);border-radius:10px;padding:20px;text-align:center;color:var(--green);margin-top:16px;font-size:14px}
+</style>
+</head>
+<body>
+<script src="shared.js"></script>
+<script>injectNav('Contact')</script>
+
+<div class="page-hero">
+  <div class="grid-lines"></div><div class="glow"></div>
+  <div class="page-hero-content">
+    <div class="badge"><span class="badge-dot pulse"></span>Response within 24 hours</div>
+    <h1>Get in Touch</h1>
+    <p>Whether you need a security assessment, want to discuss a managed services engagement, or just have a question — our team is ready to help.</p>
+  </div>
+</div>
+
+<section class="contact-sec">
+  <div class="contact-layout">
+    <!-- LEFT INFO -->
+    <div class="contact-info">
+      <p class="section-label">Contact Us</p>
+      <h3>Let's Talk Security</h3>
+      <p>Tell us about your environment and challenges. We'll recommend the right engagement model and get you a proposal within 48 hours.</p>
+
+      <div class="contact-details">
+        <div class="cd-item">
+          <div class="cd-icon">📧</div>
+          <div class="cd-text"><label>Email</label><a href="mailto:info@kripara.com">info@kripara.com</a></div>
+        </div>
+        <div class="cd-item">
+          <div class="cd-icon">📞</div>
+          <div class="cd-text"><label>Phone</label><a href="tel:+911234567890">+91 123 456 7890</a></div>
+        </div>
+        <div class="cd-item">
+          <div class="cd-icon">🚨</div>
+          <div class="cd-text"><label>Security Hotline (24×7)</label><a href="tel:+911800KRIPARA">1800-KRIPARA</a></div>
+        </div>
+        <div class="cd-item">
+          <div class="cd-icon">📍</div>
+          <div class="cd-text"><label>Headquarters</label><span>Mumbai, Maharashtra, India</span></div>
+        </div>
+      </div>
+
+      <div class="office-hours">
+        <h5>Business Hours</h5>
+        <div class="oh-row active"><span class="oh-day">Monday – Friday</span><span class="oh-time">9:00 AM – 7:00 PM IST</span></div>
+        <div class="oh-row"><span class="oh-day">Saturday</span><span class="oh-time">10:00 AM – 4:00 PM IST</span></div>
+        <div class="oh-row"><span class="oh-day">Sunday</span><span class="oh-time">Closed</span></div>
+        <div class="oh-row active" style="margin-top:12px;padding-top:12px;border-top:1px solid var(--border2)"><span class="oh-day">SOC Monitoring</span><span class="oh-time">24 × 7 × 365</span></div>
+      </div>
+    </div>
+
+    <!-- RIGHT FORM -->
+    <div class="contact-form">
+      <h3 style="margin-bottom:6px">Send Us a Message</h3>
+      <p style="font-size:13px;color:var(--muted);font-weight:300;margin-bottom:28px">Fill in the form below and a specialist will be in touch within 24 hours.</p>
+
+      <div class="form-grid">
+        <div class="form-group"><label>First Name</label><input type="text" placeholder="Rahul"></div>
+        <div class="form-group"><label>Last Name</label><input type="text" placeholder="Sharma"></div>
+        <div class="form-group"><label>Work Email</label><input type="email" placeholder="rahul@company.com"></div>
+        <div class="form-group"><label>Phone</label><input type="tel" placeholder="+91 98765 43210"></div>
+        <div class="form-group"><label>Company</label><input type="text" placeholder="Acme Corp"></div>
+        <div class="form-group"><label>Company Size</label>
+          <select>
+            <option value="">Select size</option>
+            <option>1–50 employees</option>
+            <option>51–200 employees</option>
+            <option>201–500 employees</option>
+            <option>500+ employees</option>
+          </select>
+        </div>
+        <div class="form-group full"><label>Industry</label>
+          <select>
+            <option value="">Select your industry</option>
+            <option>BFSI / FinTech</option>
+            <option>Healthcare / HealthTech</option>
+            <option>Retail / E-Commerce</option>
+            <option>Manufacturing / OT</option>
+            <option>SaaS / Technology</option>
+            <option>Other</option>
+          </select>
+        </div>
+        <div class="form-group full"><label>What are you interested in?</label>
+          <select>
+            <option value="">Select a service</option>
+            <option>Managed IT (MSP)</option>
+            <option>Managed Security (MSSP)</option>
+            <option>VAPT / Penetration Testing</option>
+            <option>Compliance & GRC</option>
+            <option>Full Secure Pro / GRC Bundle</option>
+            <option>Not sure — need a recommendation</option>
+          </select>
+        </div>
+        <div class="form-group full"><label>Tell us about your challenge</label>
+          <textarea placeholder="Describe your current IT/security environment, key challenges, or compliance goals..."></textarea>
+        </div>
+      </div>
+      <button class="form-submit" onclick="handleSubmit()">Send Message →</button>
+      <div class="success-msg" id="successMsg">✓ Message sent! We'll get back to you within 24 hours.</div>
+      <p class="form-note">By submitting this form, you agree to our Privacy Policy. We never share your data.</p>
+    </div>
+  </div>
+</section>
+
+<!-- OFFICES -->
+<section class="offices">
+  <p class="section-label">Our Locations</p>
+  <h2>Where We Operate</h2>
+  <div class="offices-grid">
+    <div class="office-card">
+      <div class="office-flag">🇮🇳</div>
+      <h4>Mumbai</h4>
+      <p>Headquarters — Bandra Kurla Complex, Mumbai, Maharashtra 400051</p>
+      <span class="office-type ot-hq">HEADQUARTERS</span>
+    </div>
+    <div class="office-card">
+      <div class="office-flag">🇮🇳</div>
+      <h4>Bangalore</h4>
+      <p>Tech Hub — Whitefield, Bangalore, Karnataka 560066</p>
+      <span class="office-type ot-branch">BRANCH OFFICE</span>
+    </div>
+    <div class="office-card">
+      <div class="office-flag">🇮🇳</div>
+      <h4>Delhi NCR</h4>
+      <p>North India — Cyber City, Gurugram, Haryana 122002</p>
+      <span class="office-type ot-branch">BRANCH OFFICE</span>
+    </div>
+    <div class="office-card">
+      <div class="office-flag">🇦🇪</div>
+      <h4>Dubai</h4>
+      <p>MENA Operations — Dubai Internet City, UAE</p>
+      <span class="office-type ot-branch">REGIONAL OFFICE</span>
+    </div>
+  </div>
+</section>
+
+<div class="cta-strip">
+  <p class="section-label">Immediate Need?</p>
+  <h2>Security Incident? Call Our Hotline.</h2>
+  <p>Our 24×7 incident response team is always ready. Don't wait — every minute counts.</p>
+  <div class="cta-actions">
+    <a href="tel:+911800KRIPARA" class="btn-primary">🚨 Call 1800-KRIPARA</a>
+    <a href="mailto:ir@kripara.com" class="btn-outline">Email Incident Response</a>
+  </div>
+</div>
+
+<script>
+function handleSubmit(){
+  document.getElementById('successMsg').style.display='block';
+  setTimeout(()=>{document.getElementById('successMsg').style.display='none'},5000);
+}
+injectFooter();
+</script>
+</body>
+</html>

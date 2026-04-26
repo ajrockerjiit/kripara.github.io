@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>KriPaRa — Managed IT & Cybersecurity Services</title>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<style>
+.hero{min-height:100vh;display:flex;align-items:center;padding:130px 5% 80px;position:relative;overflow:hidden;background:var(--dark)}
+.hero-glow1{position:absolute;width:600px;height:600px;background:#0066CC;border-radius:50%;filter:blur(110px);opacity:0.14;top:-150px;right:-100px;pointer-events:none}
+.hero-glow2{position:absolute;width:350px;height:350px;background:#00D4FF;border-radius:50%;filter:blur(100px);opacity:0.09;bottom:-50px;left:15%;pointer-events:none}
+.hero-content{position:relative;z-index:2;max-width:680px}
+.hero-content h1{margin-bottom:24px}
+.hero-content h1 em{color:var(--accent);font-style:normal}
+.hero-desc{font-size:17px;line-height:1.75;color:var(--muted);max-width:520px;margin-bottom:44px;font-weight:300}
+.hero-actions{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:56px}
+.hero-trust{display:flex;align-items:center;gap:20px;flex-wrap:wrap}
+.trust-label{font-size:11px;color:var(--muted);letter-spacing:0.08em;text-transform:uppercase}
+.trust-badges{display:flex;gap:10px;flex-wrap:wrap}
+.trust-badge{background:rgba(255,255,255,0.04);border:1px solid var(--border);border-radius:6px;padding:6px 14px;font-size:11px;font-weight:600;color:var(--muted);letter-spacing:0.05em}
+.hero-right{position:absolute;right:4%;top:50%;transform:translateY(-50%);z-index:2;display:flex;flex-direction:column;gap:16px}
+.stat-card{background:rgba(10,22,40,0.85);border:1px solid var(--border);border-radius:14px;padding:22px 28px;text-align:center;backdrop-filter:blur(16px);min-width:140px}
+.stat-num{font-family:'Syne',sans-serif;font-weight:700;font-size:30px;color:var(--accent);line-height:1}
+.stat-label{font-size:11px;color:var(--muted);margin-top:5px;letter-spacing:0.07em;text-transform:uppercase}
+
+.features{background:var(--navy)}
+.features-intro{max-width:560px;margin-bottom:60px}
+.features-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px}
+.feat-card{display:flex;gap:18px;align-items:flex-start}
+.feat-icon{width:48px;height:48px;border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:22px;flex-shrink:0}
+.fi-blue{background:rgba(0,102,204,0.18);border:1px solid rgba(0,102,204,0.3)}
+.fi-cyan{background:rgba(0,212,255,0.1);border:1px solid rgba(0,212,255,0.2)}
+.fi-green{background:rgba(0,229,160,0.1);border:1px solid rgba(0,229,160,0.2)}
+.fi-purple{background:rgba(130,80,255,0.1);border:1px solid rgba(130,80,255,0.2)}
+.feat-text h4{margin-bottom:6px}
+.feat-text p{font-size:13.5px;color:var(--muted);line-height:1.65;font-weight:300}
+
+.model{background:var(--darker);text-align:center}
+.model-intro{max-width:560px;margin:0 auto 56px}
+.model-intro .section-desc{margin:0 auto}
+.model-flow{display:flex;justify-content:center;align-items:center;gap:0;flex-wrap:wrap;margin-bottom:56px}
+.mf-block{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:32px 24px;text-align:center;width:210px}
+.mf-block.center{background:linear-gradient(135deg,rgba(0,102,204,0.3),rgba(0,212,255,0.08));border-color:rgba(0,212,255,0.4);width:250px}
+.mf-block.center h4{color:var(--accent);font-size:16px}
+.mf-arrow{color:var(--accent);font-size:24px;padding:0 10px}
+.bundles{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px}
+.bundle{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:22px 20px}
+.bundle h4{font-size:15px;margin-bottom:6px}
+.bundle p{font-size:13px;color:var(--muted);font-weight:300}
+
+.industries-sec{background:var(--navy)}
+.ind-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-top:48px}
+.ind-item{background:var(--card);border:1px solid var(--border);border-radius:10px;padding:22px 16px;text-align:center;transition:all .25s}
+.ind-item:hover{border-color:var(--accent);background:rgba(0,212,255,0.04)}
+.ind-icon{font-size:26px;margin-bottom:10px}
+.ind-item span{font-size:13px;font-weight:500;color:var(--text)}
+
+.compliance-sec{background:var(--dark)}
+.comp-badges{display:flex;flex-wrap:wrap;gap:12px;margin-top:40px}
+.comp-badge{background:var(--mid);border:1px solid var(--border);border-radius:8px;padding:14px 22px;font-family:'Syne',sans-serif;font-weight:600;font-size:13px;color:var(--accent);letter-spacing:0.05em}
+</style>
+</head>
+<body>
+<script src="shared.js"></script>
+<script>injectNav('Home')</script>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="grid-lines"></div>
+  <div class="hero-glow1"></div>
+  <div class="hero-glow2"></div>
+  <div class="hero-content">
+    <div class="badge"><span class="badge-dot pulse"></span>MSP-Led · MSSP-Enabled Model</div>
+    <h1>Secure IT Operations<br>at <em>Enterprise Scale</em></h1>
+    <p class="hero-desc">KriPaRa delivers integrated Managed IT and Cybersecurity services — keeping your enterprise reliable, secure, and always compliant in an evolving threat landscape.</p>
+    <div class="hero-actions">
+      <a href="services.html" class="btn-primary">Explore Services</a>
+      <a href="pricing.html" class="btn-outline">View Packages</a>
+    </div>
+    <div class="hero-trust">
+      <span class="trust-label">Compliance Ready</span>
+      <div class="trust-badges">
+        <span class="trust-badge">ISO 27001</span>
+        <span class="trust-badge">SOC 2</span>
+        <span class="trust-badge">HIPAA</span>
+        <span class="trust-badge">PCI-DSS</span>
+      </div>
+    </div>
+  </div>
+  <div class="hero-right">
+    <div class="stat-card"><div class="stat-num">24×7</div><div class="stat-label">SOC Monitoring</div></div>
+    <div class="stat-card"><div class="stat-num">5+</div><div class="stat-label">Industry Verticals</div></div>
+    <div class="stat-card"><div class="stat-num">100%</div><div class="stat-label">Audit Ready</div></div>
+    <div class="stat-card"><div class="stat-num">MSP+</div><div class="stat-label">MSSP Enabled</div></div>
+  </div>
+</section>
+
+<!-- FEATURES -->
+<section class="features">
+  <div class="features-intro">
+    <p class="section-label">Why KriPaRa</p>
+    <h2>One Partner. Full Protection.</h2>
+    <p class="section-desc">We bridge IT operations and cybersecurity so you never have to choose between uptime and security.</p>
+  </div>
+  <div class="features-grid">
+    <div class="card feat-card"><div class="feat-icon fi-blue">🖥️</div><div class="feat-text"><h4>Managed IT (MSP)</h4><p>Server, network, endpoint, and helpdesk — full IT operations under one roof.</p></div></div>
+    <div class="card feat-card"><div class="feat-icon fi-cyan">🛡️</div><div class="feat-text"><h4>Cyber Defense (MSSP)</h4><p>24×7 SOC-backed threat monitoring, detection, and incident response.</p></div></div>
+    <div class="card feat-card"><div class="feat-icon fi-green">🔍</div><div class="feat-text"><h4>Proactive VAPT</h4><p>Vulnerability assessments and penetration testing before attackers find the gaps.</p></div></div>
+    <div class="card feat-card"><div class="feat-icon fi-purple">📋</div><div class="feat-text"><h4>Compliance & GRC</h4><p>ISO 27001, SOC 2, HIPAA, GDPR, PCI-DSS — stay audit-ready always.</p></div></div>
+    <div class="card feat-card"><div class="feat-icon fi-blue">💾</div><div class="feat-text"><h4>Backup & DR</h4><p>Resilient backup and tested disaster recovery for guaranteed business continuity.</p></div></div>
+    <div class="card feat-card"><div class="feat-icon fi-cyan">📊</div><div class="feat-text"><h4>Business-Aligned IT</h4><p>Technology services mapped to your business objectives — reduce complexity, control risk.</p></div></div>
+  </div>
+</section>
+
+<!-- MODEL -->
+<section class="model">
+  <p class="section-label">Our Model</p>
+  <h2>MSP-Led → MSSP-Enabled</h2>
+  <div class="model-intro"><p class="section-desc">Operational stability as the foundation, proactive cyber defense layered on top.</p></div>
+  <div class="model-flow">
+    <div class="mf-block"><h4>Managed IT (MSP)</h4><p style="font-size:12px;color:var(--muted);margin-top:6px">Infrastructure, uptime & ops</p></div>
+    <div class="mf-arrow">→</div>
+    <div class="mf-block center"><h4>Unified Platform</h4><p style="font-size:12px;color:var(--muted);margin-top:6px">NOC + SOC integrated delivery</p></div>
+    <div class="mf-arrow">→</div>
+    <div class="mf-block"><h4>Cyber Defense (MSSP)</h4><p style="font-size:12px;color:var(--muted);margin-top:6px">Threat detection & compliance</p></div>
+  </div>
+  <div class="bundles">
+    <div class="bundle"><h4 style="color:var(--muted)">Starter MSP</h4><p>IT Support + Backups</p></div>
+    <div class="bundle"><h4 style="color:var(--accent)">Secure MSP</h4><p>MSP + EDR + SOC</p></div>
+    <div class="bundle"><h4 style="color:var(--green)">Secure Pro</h4><p>MSP + MSSP + IAM + SIEM</p></div>
+    <div class="bundle"><h4 style="color:var(--purple)">GRC Bundle</h4><p>Security + Audit + Compliance</p></div>
+  </div>
+</section>
+
+<!-- INDUSTRIES -->
+<section class="industries-sec">
+  <p class="section-label">Industry Solutions</p>
+  <h2>Built for Your Sector</h2>
+  <p class="section-desc">Tailored IT and security frameworks for regulated and high-risk industries.</p>
+  <div class="ind-grid">
+    <div class="ind-item"><div class="ind-icon">🏦</div><span>BFSI & FinTech</span></div>
+    <div class="ind-item"><div class="ind-icon">🏥</div><span>Healthcare & HealthTech</span></div>
+    <div class="ind-item"><div class="ind-icon">🛒</div><span>Retail & E-Commerce</span></div>
+    <div class="ind-item"><div class="ind-icon">⚙️</div><span>Manufacturing & OT</span></div>
+    <div class="ind-item"><div class="ind-icon">☁️</div><span>SaaS Startups</span></div>
+  </div>
+</section>
+
+<!-- COMPLIANCE -->
+<section class="compliance-sec">
+  <p class="section-label">Compliance Coverage</p>
+  <h2>Stay Audit-Ready, Always</h2>
+  <p class="section-desc">We help you achieve and maintain the world's most stringent security and privacy frameworks.</p>
+  <div class="comp-badges">
+    <div class="comp-badge">ISO 27001</div>
+    <div class="comp-badge">SOC 2 Type II</div>
+    <div class="comp-badge">GDPR</div>
+    <div class="comp-badge">HIPAA</div>
+    <div class="comp-badge">PCI-DSS</div>
+    <div class="comp-badge">NIST CSF</div>
+  </div>
+</section>
+
+<!-- CTA -->
+<div class="cta-strip">
+  <p class="section-label">Get Started</p>
+  <h2>Ready to Secure Your Digital Operations?</h2>
+  <p>Talk to our team about a tailored MSP or MSSP engagement. No complexity, no compromise.</p>
+  <div class="cta-actions">
+    <a href="contact.html" class="btn-primary">Schedule a Security Review</a>
+    <a href="services.html" class="btn-outline">Explore All Services</a>
+  </div>
+</div>
+
+<script>injectFooter()</script>
+</body>
+</html>

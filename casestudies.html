@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Case Studies — KriPaRa</title>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<style>
+.cases{background:var(--dark);padding:90px 5%}
+.case-card{background:var(--card);border:1px solid var(--border);border-radius:18px;padding:40px;margin-bottom:24px;transition:all .3s}
+.case-card:hover{border-color:rgba(0,212,255,0.3);transform:translateY(-2px)}
+.case-header{display:flex;align-items:flex-start;gap:20px;margin-bottom:28px;flex-wrap:wrap}
+.case-industry{padding:6px 16px;border-radius:100px;font-size:11px;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;flex-shrink:0}
+.ci-bfsi{background:rgba(0,102,204,0.15);color:var(--accent);border:1px solid rgba(0,102,204,0.3)}
+.ci-health{background:rgba(0,229,160,0.1);color:var(--green);border:1px solid rgba(0,229,160,0.25)}
+.ci-retail{background:rgba(130,80,255,0.1);color:var(--purple);border:1px solid rgba(130,80,255,0.25)}
+.ci-saas{background:rgba(0,212,255,0.08);color:var(--accent);border:1px solid var(--border)}
+.ci-mfg{background:rgba(255,165,0,0.1);color:#FFA500;border:1px solid rgba(255,165,0,0.25)}
+.case-title{font-family:'Syne',sans-serif;font-weight:700;font-size:22px;color:#fff;line-height:1.2}
+.case-body{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+.case-section h5{font-family:'Syne',sans-serif;font-size:12px;letter-spacing:0.1em;text-transform:uppercase;color:var(--muted);margin-bottom:12px}
+.case-section p{font-size:14px;color:var(--text);line-height:1.7;font-weight:300}
+.case-section ul{list-style:none;display:flex;flex-direction:column;gap:8px}
+.case-section ul li{font-size:14px;color:var(--text);display:flex;gap:8px;font-weight:300}
+.case-section ul li::before{content:'→';color:var(--accent);flex-shrink:0}
+.case-results{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:28px}
+.result-item{background:var(--mid);border:1px solid var(--border2);border-radius:10px;padding:16px;text-align:center}
+.r-num{font-family:'Syne',sans-serif;font-weight:700;font-size:24px;color:var(--green);line-height:1}
+.r-label{font-size:11px;color:var(--muted);margin-top:4px;letter-spacing:0.05em;line-height:1.4}
+.case-tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}
+
+.testimonials{background:var(--navy);padding:90px 5%}
+.testi-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px;margin-top:56px}
+.testi{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:28px;transition:all .3s}
+.testi:hover{border-color:rgba(0,212,255,0.3)}
+.testi-quote{font-size:15px;color:var(--text);line-height:1.75;font-weight:300;margin-bottom:20px;font-style:italic}
+.testi-quote::before{content:'"';color:var(--accent);font-size:32px;font-style:normal;display:block;margin-bottom:4px;line-height:1}
+.testi-author{display:flex;align-items:center;gap:12px}
+.author-avatar{width:40px;height:40px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:'Syne',sans-serif;font-weight:700;font-size:14px;color:#fff;flex-shrink:0}
+.author-name{font-family:'Syne',sans-serif;font-weight:600;font-size:14px;color:#fff}
+.author-role{font-size:12px;color:var(--muted)}
+</style>
+</head>
+<body>
+<script src="shared.js"></script>
+<script>injectNav('Case Studies')</script>
+
+<div class="page-hero">
+  <div class="grid-lines"></div><div class="glow"></div>
+  <div class="page-hero-content">
+    <div class="badge"><span class="badge-dot pulse"></span>Real Results, Real Clients</div>
+    <h1>Case Studies</h1>
+    <p>How KriPaRa helps organizations across industries reduce risk, achieve compliance, and maintain operational excellence.</p>
+  </div>
+</div>
+
+<section class="cases">
+  <p class="section-label">Client Stories</p>
+  <h2>Outcomes That Matter</h2>
+
+  <!-- Case 1 -->
+  <div class="case-card">
+    <div class="case-header">
+      <span class="case-industry ci-bfsi">BFSI</span>
+      <div class="case-title">Regional Bank Achieves PCI-DSS Compliance & Cuts Incident Response Time by 80%</div>
+    </div>
+    <div class="case-body">
+      <div>
+        <div class="case-section">
+          <h5>Challenge</h5>
+          <p>A mid-sized regional bank was facing a PCI-DSS audit deadline with significant gaps in their cardholder data environment. Their internal IT team lacked the security expertise to close the gaps in time, and two previous incidents had gone undetected for weeks.</p>
+        </div>
+        <div class="case-section" style="margin-top:22px">
+          <h5>Solution</h5>
+          <ul>
+            <li>Deployed Secure Pro bundle with 24×7 SOC monitoring</li>
+            <li>SIEM configured for cardholder data environment</li>
+            <li>PCI-DSS gap assessment and remediation roadmap</li>
+            <li>Staff training on security awareness and data handling</li>
+          </ul>
+        </div>
+        <div class="case-tags">
+          <span class="tag">PCI-DSS</span><span class="tag">SOC</span><span class="tag">SIEM</span><span class="tag">Incident Response</span>
+        </div>
+      </div>
+      <div>
+        <div class="case-section"><h5>Results</h5></div>
+        <div class="case-results">
+          <div class="result-item"><div class="r-num">80%</div><div class="r-label">Faster incident response</div></div>
+          <div class="result-item"><div class="r-num">100%</div><div class="r-label">PCI-DSS audit pass</div></div>
+          <div class="result-item"><div class="r-num">0</div><div class="r-label">Breaches in 12 months</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Case 2 -->
+  <div class="case-card">
+    <div class="case-header">
+      <span class="case-industry ci-health">Healthcare</span>
+      <div class="case-title">HealthTech Startup Achieves HIPAA Compliance & ISO 27001 Certification in 6 Months</div>
+    </div>
+    <div class="case-body">
+      <div>
+        <div class="case-section">
+          <h5>Challenge</h5>
+          <p>A fast-growing HealthTech company needed to achieve HIPAA compliance and ISO 27001 certification to close an enterprise deal. With no dedicated security team, they needed an end-to-end partner who could build their security program from scratch.</p>
+        </div>
+        <div class="case-section" style="margin-top:22px">
+          <h5>Solution</h5>
+          <ul>
+            <li>GRC Bundle with dedicated compliance manager</li>
+            <li>Full policy and procedure documentation suite</li>
+            <li>HIPAA Risk Analysis & Security Rule implementation</li>
+            <li>ISO 27001 gap assessment through to certification</li>
+          </ul>
+        </div>
+        <div class="case-tags">
+          <span class="tag">HIPAA</span><span class="tag">ISO 27001</span><span class="tag">GRC</span><span class="tag">Policy Development</span>
+        </div>
+      </div>
+      <div>
+        <div class="case-section"><h5>Results</h5></div>
+        <div class="case-results">
+          <div class="result-item"><div class="r-num">6mo</div><div class="r-label">ISO 27001 certified</div></div>
+          <div class="result-item"><div class="r-num">100%</div><div class="r-label">HIPAA compliant</div></div>
+          <div class="result-item"><div class="r-num">$2M+</div><div class="r-label">Enterprise deal closed</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Case 3 -->
+  <div class="case-card">
+    <div class="case-header">
+      <span class="case-industry ci-retail">Retail & E-Commerce</span>
+      <div class="case-title">E-Commerce Platform Reduces Attack Surface by 70% After VAPT & SOC Deployment</div>
+    </div>
+    <div class="case-body">
+      <div>
+        <div class="case-section">
+          <h5>Challenge</h5>
+          <p>A large e-commerce platform was experiencing increasing web application attacks and had suffered a data exposure incident. Their team had no visibility into threats and lacked proactive vulnerability management.</p>
+        </div>
+        <div class="case-section" style="margin-top:22px">
+          <h5>Solution</h5>
+          <ul>
+            <li>Full web application and API penetration test</li>
+            <li>Remediation of 47 vulnerabilities (3 critical)</li>
+            <li>Secure MSP deployment with EDR on all endpoints</li>
+            <li>24×7 SOC with e-commerce threat intel feed</li>
+          </ul>
+        </div>
+        <div class="case-tags">
+          <span class="tag">VAPT</span><span class="tag">EDR</span><span class="tag">SOC</span><span class="tag">Web Security</span>
+        </div>
+      </div>
+      <div>
+        <div class="case-section"><h5>Results</h5></div>
+        <div class="case-results">
+          <div class="result-item"><div class="r-num">70%</div><div class="r-label">Attack surface reduced</div></div>
+          <div class="result-item"><div class="r-num">47</div><div class="r-label">Vulnerabilities fixed</div></div>
+          <div class="result-item"><div class="r-num">99.97%</div><div class="r-label">Platform uptime</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Case 4 -->
+  <div class="case-card">
+    <div class="case-header">
+      <span class="case-industry ci-mfg">Manufacturing & OT</span>
+      <div class="case-title">Industrial Manufacturer Secures OT Environment & Achieves ISO 27001 Readiness</div>
+    </div>
+    <div class="case-body">
+      <div>
+        <div class="case-section">
+          <h5>Challenge</h5>
+          <p>A manufacturing company needed to secure their operational technology (OT) environment after a ransomware attack on a competitor caused industry-wide concern. Legacy systems, flat networks, and no segmentation made them highly vulnerable.</p>
+        </div>
+        <div class="case-section" style="margin-top:22px">
+          <h5>Solution</h5>
+          <ul>
+            <li>OT/IT network segmentation and architecture review</li>
+            <li>Asset discovery across OT environment</li>
+            <li>24×7 monitoring with OT-specific threat signatures</li>
+            <li>ISO 27001 readiness assessment and remediation</li>
+          </ul>
+        </div>
+        <div class="case-tags">
+          <span class="tag">OT Security</span><span class="tag">ISO 27001</span><span class="tag">Network Segmentation</span><span class="tag">Ransomware</span>
+        </div>
+      </div>
+      <div>
+        <div class="case-section"><h5>Results</h5></div>
+        <div class="case-results">
+          <div class="result-item"><div class="r-num">100%</div><div class="r-label">OT visibility achieved</div></div>
+          <div class="result-item"><div class="r-num">Zero</div><div class="r-label">Ransomware incidents</div></div>
+          <div class="result-item"><div class="r-num">ISO</div><div class="r-label">27001 ready in 9mo</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="testimonials">
+  <p class="section-label">Client Voices</p>
+  <h2>What Our Clients Say</h2>
+  <div class="testi-grid">
+    <div class="testi">
+      <div class="testi-quote">KriPaRa completely transformed our security posture. We went from having zero visibility into threats to having a fully staffed SOC watching our environment around the clock.</div>
+      <div class="testi-author">
+        <div class="author-avatar" style="background:linear-gradient(135deg,#0066CC,#00D4FF)">VP</div>
+        <div><div class="author-name">VP of IT</div><div class="author-role">Regional Bank, Maharashtra</div></div>
+      </div>
+    </div>
+    <div class="testi">
+      <div class="testi-quote">We needed ISO 27001 and HIPAA done fast to close a critical enterprise deal. KriPaRa delivered both in six months. Their compliance team is exceptional.</div>
+      <div class="testi-author">
+        <div class="author-avatar" style="background:linear-gradient(135deg,#00A870,#00E5A0)">CTO</div>
+        <div><div class="author-name">CTO</div><div class="author-role">HealthTech Startup, Bangalore</div></div>
+      </div>
+    </div>
+    <div class="testi">
+      <div class="testi-quote">After our VAPT, we fixed 47 vulnerabilities we didn't even know existed. The KriPaRa team was thorough, professional, and the reports were actionable — not just lists of CVEs.</div>
+      <div class="testi-author">
+        <div class="author-avatar" style="background:linear-gradient(135deg,#6030CC,#8250FF)">CISO</div>
+        <div><div class="author-name">CISO</div><div class="author-role">E-Commerce Platform, Delhi</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="cta-strip">
+  <p class="section-label">Your Story Next</p>
+  <h2>Let's Build Your Success Story</h2>
+  <p>Tell us your challenges — we'll design the right engagement to solve them.</p>
+  <div class="cta-actions">
+    <a href="contact.html" class="btn-primary">Start a Conversation</a>
+    <a href="pricing.html" class="btn-outline">View Packages</a>
+  </div>
+</div>
+
+<script>injectFooter()</script>
+</body>
+</html>

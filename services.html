@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Services — KriPaRa</title>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<style>
+.service-section{padding:80px 5%;border-bottom:1px solid var(--border2)}
+.service-section:last-of-type{border-bottom:none}
+.service-section.alt{background:var(--navy)}
+.service-layout{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:start}
+.service-layout.reverse{direction:rtl}
+.service-layout.reverse>*{direction:ltr}
+.service-info h2{margin-bottom:16px}
+.service-info p{color:var(--muted);font-size:15px;line-height:1.75;font-weight:300;margin-bottom:24px}
+.service-list{list-style:none;display:flex;flex-direction:column;gap:10px;margin-bottom:28px}
+.service-list li{display:flex;align-items:flex-start;gap:10px;font-size:14px;color:var(--text);font-weight:300}
+.service-list li::before{content:'';width:6px;height:6px;background:var(--accent);border-radius:50%;flex-shrink:0;margin-top:6px}
+.service-tags{display:flex;flex-wrap:wrap;gap:8px}
+.service-visual{background:var(--card);border:1px solid var(--border);border-radius:18px;padding:36px;display:flex;flex-direction:column;gap:16px}
+.vis-item{background:var(--mid);border:1px solid var(--border2);border-radius:10px;padding:16px 18px;display:flex;align-items:center;gap:14px}
+.vis-icon{font-size:20px;flex-shrink:0}
+.vis-text h5{font-family:'Syne',sans-serif;font-size:14px;color:#fff;margin-bottom:3px}
+.vis-text p{font-size:12px;color:var(--muted);font-weight:300}
+.vis-status{margin-left:auto;font-size:10px;padding:3px 10px;border-radius:100px;font-weight:600;letter-spacing:0.06em}
+.vs-active{background:rgba(0,229,160,0.12);color:var(--green);border:1px solid rgba(0,229,160,0.25)}
+.vs-watch{background:rgba(0,212,255,0.1);color:var(--accent);border:1px solid var(--border)}
+</style>
+</head>
+<body>
+<script src="shared.js"></script>
+<script>injectNav('Services')</script>
+
+<div class="page-hero">
+  <div class="grid-lines"></div><div class="glow"></div>
+  <div class="page-hero-content">
+    <div class="badge"><span class="badge-dot pulse"></span>Full-Spectrum IT & Security</div>
+    <h1>Services Built for<br>Modern Enterprises</h1>
+    <p>Every service we deliver is designed to reduce operational risk, strengthen security posture, and align technology with business outcomes.</p>
+  </div>
+</div>
+
+<!-- IT INFRASTRUCTURE -->
+<section class="service-section">
+  <div class="service-layout">
+    <div class="service-info">
+      <p class="section-label">Managed IT (MSP)</p>
+      <h2>IT Infrastructure Management</h2>
+      <p>Comprehensive managed IT operations that keep your business running 24×7. We handle everything from servers and networks to endpoints and helpdesk — so your team can focus on what matters.</p>
+      <ul class="service-list">
+        <li>IT Infrastructure & Server Management</li>
+        <li>Network Management & Monitoring</li>
+        <li>Endpoint, Identity & Access Management (IAM)</li>
+        <li>Digital Workplace & Helpdesk Services</li>
+        <li>Patch Management & OS Updates</li>
+        <li>Hardware & Asset Lifecycle Management</li>
+        <li>Backup, Disaster Recovery & Continuity (BDR/BCP)</li>
+      </ul>
+      <div class="service-tags">
+        <span class="tag">NOC</span><span class="tag">IAM</span><span class="tag">Endpoint</span><span class="tag">BDR</span><span class="tag">Helpdesk</span>
+      </div>
+    </div>
+    <div class="service-visual">
+      <div class="vis-item"><div class="vis-icon">🖥️</div><div class="vis-text"><h5>Server Health</h5><p>All systems nominal</p></div><span class="vis-status vs-active">ACTIVE</span></div>
+      <div class="vis-item"><div class="vis-icon">🌐</div><div class="vis-text"><h5>Network Traffic</h5><p>Monitored — 99.98% uptime</p></div><span class="vis-status vs-active">LIVE</span></div>
+      <div class="vis-item"><div class="vis-icon">💻</div><div class="vis-text"><h5>Endpoint Coverage</h5><p>340/340 devices managed</p></div><span class="vis-status vs-active">OK</span></div>
+      <div class="vis-item"><div class="vis-icon">🔑</div><div class="vis-text"><h5>Identity & Access</h5><p>Zero unauthorized access</p></div><span class="vis-status vs-active">SECURE</span></div>
+      <div class="vis-item"><div class="vis-icon">💾</div><div class="vis-text"><h5>Backup Status</h5><p>Last backup: 2h ago</p></div><span class="vis-status vs-watch">WATCH</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- MANAGED SECURITY -->
+<section class="service-section alt">
+  <div class="service-layout reverse">
+    <div class="service-info">
+      <p class="section-label">Managed Security (MSSP)</p>
+      <h2>24×7 Cyber Defense</h2>
+      <p>Our MSSP offering provides round-the-clock security monitoring backed by a fully staffed SOC. We detect, investigate, and respond to threats before they become incidents.</p>
+      <ul class="service-list">
+        <li>24×7 Security Monitoring (NOC & SOC-backed)</li>
+        <li>SIEM — Security Information & Event Management</li>
+        <li>EDR/XDR — Endpoint & Extended Detection & Response</li>
+        <li>Incident Response & Threat Containment</li>
+        <li>Threat Intelligence & Hunting</li>
+        <li>Dark Web Monitoring</li>
+      </ul>
+      <div class="service-tags">
+        <span class="tag">SOC</span><span class="tag">SIEM</span><span class="tag">EDR/XDR</span><span class="tag">Threat Intel</span><span class="tag">IR</span>
+      </div>
+    </div>
+    <div class="service-visual">
+      <div class="vis-item"><div class="vis-icon">🛡️</div><div class="vis-text"><h5>SOC Status</h5><p>Fully staffed — 3 analysts on shift</p></div><span class="vis-status vs-active">LIVE</span></div>
+      <div class="vis-item"><div class="vis-icon">📡</div><div class="vis-text"><h5>Threats Detected Today</h5><p>14 alerts — 14 resolved</p></div><span class="vis-status vs-active">CLEAR</span></div>
+      <div class="vis-item"><div class="vis-icon">🔬</div><div class="vis-text"><h5>SIEM Events</h5><p>12,400 events processed/hr</p></div><span class="vis-status vs-active">NORMAL</span></div>
+      <div class="vis-item"><div class="vis-icon">⚡</div><div class="vis-text"><h5>Mean Response Time</h5><p>avg 4.2 min to containment</p></div><span class="vis-status vs-active">FAST</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- VAPT -->
+<section class="service-section">
+  <div class="service-layout">
+    <div class="service-info">
+      <p class="section-label">Offensive Security</p>
+      <h2>VAPT & Vulnerability Management</h2>
+      <p>Find weaknesses before attackers do. Our certified security engineers perform rigorous vulnerability assessments and penetration tests across your full attack surface.</p>
+      <ul class="service-list">
+        <li>Network & Infrastructure Penetration Testing</li>
+        <li>Web Application & API Security Testing</li>
+        <li>Mobile Application Security Assessment</li>
+        <li>Cloud Configuration Review (AWS, Azure, GCP)</li>
+        <li>Social Engineering & Phishing Simulations</li>
+        <li>Red Team Exercises</li>
+        <li>Remediation Guidance & Retesting</li>
+      </ul>
+      <div class="service-tags">
+        <span class="tag">Pen Testing</span><span class="tag">VA Scans</span><span class="tag">Red Team</span><span class="tag">Cloud Review</span>
+      </div>
+    </div>
+    <div class="service-visual">
+      <div class="vis-item"><div class="vis-icon">🔍</div><div class="vis-text"><h5>Scope Defined</h5><p>Network + Web + API</p></div><span class="vis-status vs-active">READY</span></div>
+      <div class="vis-item"><div class="vis-icon">🚨</div><div class="vis-text"><h5>Critical Vulnerabilities</h5><p>0 open (3 remediated)</p></div><span class="vis-status vs-active">CLEAN</span></div>
+      <div class="vis-item"><div class="vis-icon">📊</div><div class="vis-text"><h5>Risk Score</h5><p>Reduced from 78 → 12</p></div><span class="vis-status vs-active">LOW</span></div>
+      <div class="vis-item"><div class="vis-icon">📄</div><div class="vis-text"><h5>Report Delivered</h5><p>Executive + Technical summary</p></div><span class="vis-status vs-watch">REVIEW</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- COMPLIANCE -->
+<section class="service-section alt">
+  <div class="service-layout reverse">
+    <div class="service-info">
+      <p class="section-label">Audit & Compliance</p>
+      <h2>GRC & Regulatory Readiness</h2>
+      <p>We help organizations navigate complex regulatory landscapes with structured compliance programs, gap assessments, and audit preparation — across every major framework.</p>
+      <ul class="service-list">
+        <li>ISO 27001 Implementation & Certification Support</li>
+        <li>SOC 2 Type I & Type II Readiness</li>
+        <li>GDPR Data Protection Program</li>
+        <li>HIPAA Security Rule Compliance</li>
+        <li>PCI-DSS Scoping & Remediation</li>
+        <li>NIST CSF Gap Assessment</li>
+        <li>Policy & Procedure Development</li>
+      </ul>
+      <div class="service-tags">
+        <span class="tag">ISO 27001</span><span class="tag">SOC 2</span><span class="tag">HIPAA</span><span class="tag">PCI-DSS</span><span class="tag">GDPR</span>
+      </div>
+    </div>
+    <div class="service-visual">
+      <div class="vis-item"><div class="vis-icon">✅</div><div class="vis-text"><h5>ISO 27001</h5><p>Gap assessment complete</p></div><span class="vis-status vs-active">READY</span></div>
+      <div class="vis-item"><div class="vis-icon">🔐</div><div class="vis-text"><h5>SOC 2 Type II</h5><p>Controls implemented</p></div><span class="vis-status vs-active">ACTIVE</span></div>
+      <div class="vis-item"><div class="vis-icon">🌍</div><div class="vis-text"><h5>GDPR</h5><p>DPA & policies in place</p></div><span class="vis-status vs-active">COMPLIANT</span></div>
+      <div class="vis-item"><div class="vis-icon">🏥</div><div class="vis-text"><h5>HIPAA</h5><p>Risk analysis underway</p></div><span class="vis-status vs-watch">IN PROGRESS</span></div>
+    </div>
+  </div>
+</section>
+
+<div class="cta-strip">
+  <p class="section-label">Ready to Begin?</p>
+  <h2>Find the Right Service for Your Needs</h2>
+  <p>Our team will assess your environment and recommend the right engagement model.</p>
+  <div class="cta-actions">
+    <a href="contact.html" class="btn-primary">Talk to an Expert</a>
+    <a href="pricing.html" class="btn-outline">View Pricing</a>
+  </div>
+</div>
+
+<script>injectFooter()</script>
+</body>
+</html>
